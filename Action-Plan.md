@@ -1,4 +1,3 @@
-# Action Plan
 
 The team will meet Tuesdays, Thursdays, Saturdays and during their own free time. 
 
